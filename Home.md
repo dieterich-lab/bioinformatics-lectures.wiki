@@ -1,6 +1,6 @@
-# Introduction to Bioinformatics
+# Introduction to bioinformatics
 
-## Preparation Workshop
+## Preparation workshop
 
 See: [Preparation-Workshop](Preparation-Workshop)
 
