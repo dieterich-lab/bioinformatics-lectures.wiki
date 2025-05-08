@@ -1,21 +1,22 @@
-# Further reading
+# External links and further reading
 
-Here you can find web pages and research papers on your topic of interest:
+These links are being provided as a convenience and for informational purposes only; they do not constitute an endorsement or an approval by us.
+We bear no responsibility for the accuracy or content of external sites.
 
-## Key points in batch effects
+## Batch effects in high-throughput data
 
 > Leek, Jeffrey T., et al. "Tackling the widespread and critical impact of batch effects in high-throughput data." Nature Reviews Genetics 11.10 (2010): 733-739. <https://doi.org/10.1038/nrg2825>
 
-This work highlights the need to measure and, potentily, correct potential batch effects in high-throughput experiments.
+This work highlights the need to measure and correct potential batch effects in high-throughput experiments.
 A hands-on workflow is presented here: <http://jtleek.com/genstats/inst/doc/02_13_batch-effects.html#adjusting-for-batch-effects-with-combat>
 
-## Best practices for RNA-Seq design and analysis
+## Best practices for RNA-Seq data analysis
 
 > Conesa, A., Madrigal, P., Tarazona, S. et al. A survey of best practices for RNA-seq data analysis. Genome Biol 17, 13 (2016). <https://doi.org/10.1186/s13059-016-0881-8>
 
 This seminal review presents the concepts of all steps in RNA-Seq experiment, from a computational perspective.
 
-## Exploratory analysis and differential gene expression workflow from gene counts in R
+## Differential gene expression workflow with DESeq2
 
 This is a very detailed guide on differential gene expression analysis.
 
@@ -34,7 +35,7 @@ Similar to the above, but for transcript expression analysis.
 ## Vizualization
 
 - [Integrative Genomics Viewer (IGV)](https://software.broadinstitute.org/software/igv/home)
-- [The genome browser](http://genome-euro.ucsc.edu/cgi-bin/hgGateway?redirect=manual&source=genome.ucsc.edu)
+- [The UCSC genome browser](http://genome-euro.ucsc.edu/cgi-bin/hgGateway?redirect=manual&source=genome.ucsc.edu)
 
 ## Databases
 

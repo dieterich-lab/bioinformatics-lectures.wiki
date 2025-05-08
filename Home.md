@@ -1,10 +1,10 @@
 # Introduction to bioinformatics
 
-## Preparation workshop
+## How to get ready for the practical
 
-See: [Preparation-Workshop](Preparation-Workshop)
+See [Preparation Workshop](Preparation-Workshop)
 
-## Further reading
+## External links and further reading
 
-See: [Further-Reading](Further-Reading)
+See [Further Reading](Further-Reading)
 
